@@ -1,5 +1,0 @@
-{"name":"asirbad-creation","main":"src/index.js","compatibility_date":"2026-12-01",
-"assets":{"directory":"./public","binding":"ASSETS","run_worker_first":true,"html_handling":"none"},
-"vars":{"ADMIN_PHONE":"+919831102291"},
-"r2_buckets":[{"binding":"MEDIA","bucket_name":"asirbad-media"}],
-"d1_databases":[{"binding":"DB","database_name":"asirbad","database_id":"7e3fae3c-cc3f-4d47-9b6d-095e135d4fdd","migrations_dir":"migrations"}]}
