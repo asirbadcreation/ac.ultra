@@ -1,0 +1,1 @@
+{"name":"asirbad-creation","private":true,"type":"module","scripts":{"dev":"wrangler dev","deploy":"wrangler deploy","test":"node --experimental-sqlite test/api.mjs"},"devDependencies":{"wrangler":"^4"}}

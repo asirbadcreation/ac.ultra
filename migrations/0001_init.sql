@@ -1,0 +1,11 @@
+CREATE TABLE products(id INTEGER PRIMARY KEY,slug TEXT UNIQUE NOT NULL,name TEXT NOT NULL,price TEXT NOT NULL DEFAULT '',description TEXT NOT NULL DEFAULT '',image TEXT NOT NULL DEFAULT '',position INTEGER NOT NULL DEFAULT 0,published INTEGER NOT NULL DEFAULT 0,created_at TEXT DEFAULT CURRENT_TIMESTAMP,updated_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE sessions(token_hash TEXT PRIMARY KEY,expires INTEGER NOT NULL);
+CREATE TABLE login_attempts(ip TEXT NOT NULL,at INTEGER NOT NULL);
+CREATE INDEX idx_attempts ON login_attempts(at);
+CREATE TABLE totp_state(id INTEGER PRIMARY KEY CHECK(id=1),last_step INTEGER NOT NULL);
+INSERT INTO totp_state VALUES(1,0);
+INSERT INTO products(slug,name,price,image,position,published) VALUES('custom-bill-book-printing','Custom Bill Book Printing','₹119 onwards','https://i.postimg.cc/VNHvX01b/bill-book.jpg',0,1);
+INSERT INTO products(slug,name,price,image,position,published) VALUES('calendar-printing','Calendar Printing','₹139 onwards','https://i.postimg.cc/9QgCk3S4/calender.jpg',1,1);
+INSERT INTO products(slug,name,price,image,position,published) VALUES('visiting-card-100-pcs','Visiting Card (100 pcs)','₹119','https://i.postimg.cc/rmXX6q9F/visiting-card.jpg',2,1);
+INSERT INTO products(slug,name,price,image,position,published) VALUES('self-ink-stamp','Self Ink Stamp','₹349 - ₹399','https://i.postimg.cc/j5scn9xh/Whats-App-Image-2026-04-03-at-9-33-40-PM.jpg',3,1);
+INSERT INTO products(slug,name,price,image,position,published) VALUES('id-card-lanyard-printing','ID Card / Lanyard Printing','₹25 - ₹250','https://i.postimg.cc/Dy2hyy3f/lanyard.jpg',4,1);
